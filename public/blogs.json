@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "title": "Getting Started with React 19: What's New and Exciting",
+    "author": {
+      "name": "Sarah Johnson",
+      "image": "https://i.pravatar.cc/150?img=47"
+    },
+    "coverImage": "https://picsum.photos/seed/react19/800/450",
+    "postedDate": "2026-02-15",
+    "readingTime": "5",
+    "hashtags": ["#React", "#JavaScript", "#WebDev", "#Frontend"]
+  },
+  {
+    "id": 2,
+    "title": "Mastering Tailwind CSS: Tips and Tricks for Clean UI",
+    "author": {
+      "name": "James Patel",
+      "image": "https://i.pravatar.cc/150?img=12"
+    },
+    "coverImage": "https://picsum.photos/seed/tailwind/800/450",
+    "postedDate": "2026-02-18",
+    "readingTime": "7",
+    "hashtags": ["#TailwindCSS", "#CSS", "#UI", "#Design"]
+  },
+  {
+    "id": 3,
+    "title": "Why TypeScript is a Game Changer for Large Scale Apps",
+    "author": {
+      "name": "Emily Chen",
+      "image": "https://i.pravatar.cc/150?img=23"
+    },
+    "coverImage": "https://picsum.photos/seed/typescript/800/450",
+    "postedDate": "2026-02-20",
+    "readingTime": "6",
+    "hashtags": ["#TypeScript", "#JavaScript", "#Programming", "#WebDev"]
+  },
+  {
+    "id": 4,
+    "title": "Node.js Best Practices You Should Follow in 2026",
+    "author": {
+      "name": "David Kimura",
+      "image": "https://i.pravatar.cc/150?img=33"
+    },
+    "coverImage": "https://picsum.photos/seed/nodejs/800/450",
+    "postedDate": "2026-02-22",
+    "readingTime": "8",
+    "hashtags": ["#NodeJS", "#Backend", "#JavaScript", "#API"]
+  },
+  {
+    "id": 5,
+    "title": "Understanding useEffect: A Deep Dive for React Developers",
+    "author": {
+      "name": "Aisha Rahman",
+      "image": "https://i.pravatar.cc/150?img=56"
+    },
+    "coverImage": "https://picsum.photos/seed/useeffect/800/450",
+    "postedDate": "2026-02-25",
+    "readingTime": "9",
+    "hashtags": ["#React", "#Hooks", "#Frontend", "#JavaScript"]
+  },
+  {
+    "id": 6,
+    "title": "Building REST APIs with Express and MongoDB",
+    "author": {
+      "name": "Carlos Rivera",
+      "image": "https://i.pravatar.cc/150?img=68"
+    },
+    "coverImage": "https://picsum.photos/seed/expressapi/800/450",
+    "postedDate": "2026-02-27",
+    "readingTime": "10",
+    "hashtags": ["#ExpressJS", "#MongoDB", "#REST", "#Backend"]
+  },
+  {
+    "id": 7,
+    "title": "Git & GitHub: Workflows Every Developer Must Know",
+    "author": {
+      "name": "Priya Nair",
+      "image": "https://i.pravatar.cc/150?img=41"
+    },
+    "coverImage": "https://picsum.photos/seed/githubflow/800/450",
+    "postedDate": "2026-03-01",
+    "readingTime": "4",
+    "hashtags": ["#Git", "#GitHub", "#DevOps", "#Programming"]
+  },
+  {
+    "id": 8,
+    "title": "CSS Grid vs Flexbox: When to Use Which?",
+    "author": {
+      "name": "Liam O'Brien",
+      "image": "https://i.pravatar.cc/150?img=15"
+    },
+    "coverImage": "https://picsum.photos/seed/cssgrid/800/450",
+    "postedDate": "2026-03-03",
+    "readingTime": "6",
+    "hashtags": ["#CSS", "#Grid", "#Flexbox", "#Frontend"]
+  }
+]
